@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Image Gallery</h1>
+
+    <input type="text" id="searchInput" placeholder="Search images...">
+
+    <div class="filters">
+        <button onclick="filterImages('All')">All</button>
+        <button onclick="filterImages('Nature')">Nature</button>
+        <button onclick="filterImages('City')">City</button>
+        <button onclick="filterImages('Waterfall')">Waterfall</button>
+        <button onclick="filterImages('Mountains')">Mountains</button>
+        <button onclick="filterImages('Flowers')">Flowers</button>
+    </div>
+
+    <div id="gallery" class="gallery"></div>
+</div>
+
+<div id="modal" class="modal">
+    <span id="closeModal">&times;</span>
+    <img id="modalImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
